@@ -1,0 +1,12 @@
+/* header */
+/* main */
+/* main_banner_slides */
+:root {
+  --swiper-theme-color: #276620;
+}
+/* food_banner_click */
+.swiper-button-next,
+.swiper-button-prev {
+  color: #fff;
+}
+/* footer */
